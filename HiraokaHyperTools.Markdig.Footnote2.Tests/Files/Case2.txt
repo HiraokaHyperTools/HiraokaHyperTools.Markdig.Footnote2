@@ -1,0 +1,8 @@
+﻿Test B [^2]
+
+Test A [^1]
+
+Notes: [^1] [^2]
+
+[^1]: Foot note A
+[^2]: Foot note B

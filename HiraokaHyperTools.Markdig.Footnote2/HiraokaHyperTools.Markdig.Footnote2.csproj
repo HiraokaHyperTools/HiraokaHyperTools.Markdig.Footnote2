@@ -1,0 +1,25 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFrameworks>net48;netstandard2.0</TargetFrameworks>
+
+    <PackageId>HiraokaHyperTools.Markdig.Footnote2</PackageId>
+    <Version>0.2.0</Version>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <Authors>kenjiuno</Authors>
+    <Company>HIRAOKA HYPERS TOOLS, Inc.</Company>
+    <Copyright>(c) 2026 HIRAOKA HYPERS TOOLS, Inc.</Copyright>
+    <Description>A private footnote2 extension for Markdig.</Description>
+    <!-- https://spdx.org/licenses/ -->
+    <PackageLicenseExpression>BSD-2-Clause</PackageLicenseExpression>
+    <PackageProjectUrl>https://github.com/HiraokaHyperTools/HiraokaHyperTools.Markdig.Footnote2</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/HiraokaHyperTools/HiraokaHyperTools.Markdig.Footnote2.git</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Markdig" Version="1.3.2" />
+
+    <None Include="..\README.md" Pack="true" PackagePath="\" />
+  </ItemGroup>
+</Project>
